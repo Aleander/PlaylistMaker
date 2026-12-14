@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
+
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/main_blue"
@@ -25,9 +28,15 @@
         android:layout_weight="1"
         android:backgroundTint="@color/YP_White"
         android:padding="0dp"
-        android:textSize="@dimen/text_22sp"
         android:text="@string/button_search"
-        android:textColor="@color/YP_Black" />
+        android:textColor="@color/YP_Black"
+        android:textSize="@dimen/text_22sp"
+        app:cornerRadius="@dimen/_20dp"
+        app:icon="@drawable/search_icon"
+        app:iconGravity="textStart"
+        app:iconPadding="1dp"
+        app:iconTint="@color/YP_Black" />
+
 
     <Button
         android:layout_width="match_parent"
@@ -36,9 +45,14 @@
         android:layout_marginBottom="@dimen/_4dp"
         android:layout_weight="1"
         android:backgroundTint="@color/YP_White"
-        android:textSize="@dimen/text_22sp"
         android:text="@string/button_media_library"
-        android:textColor="@color/YP_Black" />
+        android:textColor="@color/YP_Black"
+        android:textSize="@dimen/text_22sp"
+        app:cornerRadius="@dimen/_20dp"
+        app:icon="@drawable/media_library_icon"
+        app:iconGravity="textStart"
+        app:iconPadding="1dp"
+        app:iconTint="@color/YP_Black" />
 
     <Button
         android:layout_width="match_parent"
@@ -47,9 +61,14 @@
         android:layout_marginBottom="22dp"
         android:layout_weight="1"
         android:backgroundTint="@color/YP_White"
-        android:textSize="@dimen/text_22sp"
         android:text="@string/button_settings"
-        android:textColor="@color/YP_Black" />
+        android:textColor="@color/YP_Black"
+        android:textSize="@dimen/text_22sp"
+        app:cornerRadius="@dimen/_20dp"
+        app:icon="@drawable/settings_icon"
+        app:iconGravity="textStart"
+        app:iconPadding="1dp"
+        app:iconTint="@color/YP_Black" />
 
 
 </LinearLayout>
