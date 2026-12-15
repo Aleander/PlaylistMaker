@@ -8,10 +8,10 @@
     android:background="@color/YP_White"
     android:orientation="vertical">
 
-    <TextView
-        android:layout_width="wrap_content"
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/setting_switch"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_gravity="start"
         android:layout_marginHorizontal="12dp"
         android:layout_marginTop="10dp"
         android:layout_marginBottom="34dp"
@@ -33,11 +33,11 @@
         android:paddingLeft="16dp"
         android:paddingRight="18dp"
         android:paddingVertical="20dp"
-        android:text="Поделиться приложением"
+        android:text="@string/dark_mode"
         android:textAllCaps="false"
         android:textColor="@color/search_black"
         android:textSize="16sp"
-        app:icon="@drawable/search_icon"
+        app:icon="@drawable/share_icon"
         app:iconGravity="end"
         app:iconTint="@color/YP_Text_Gray" />
 
@@ -49,11 +49,11 @@
         android:paddingLeft="16dp"
         android:paddingRight="18dp"
         android:paddingVertical="20dp"
-        android:text="Поделиться приложением"
+        android:text="@string/share"
         android:textAllCaps="false"
         android:textColor="@color/search_black"
         android:textSize="16sp"
-        app:icon="@drawable/search_icon"
+        app:icon="@drawable/share_icon"
         app:iconGravity="end"
         app:iconTint="@color/YP_Text_Gray" />
 
@@ -65,11 +65,11 @@
         android:paddingLeft="16dp"
         android:paddingRight="18dp"
         android:paddingVertical="20dp"
-        android:text="Поделиться приложением"
+        android:text="@string/support"
         android:textAllCaps="false"
         android:textColor="@color/search_black"
         android:textSize="16sp"
-        app:icon="@drawable/search_icon"
+        app:icon="@drawable/support_icon"
         app:iconGravity="end"
         app:iconTint="@color/YP_Text_Gray" />
 
@@ -81,11 +81,11 @@
         android:paddingLeft="16dp"
         android:paddingRight="18dp"
         android:paddingVertical="20dp"
-        android:text="Поделиться приложением"
+        android:text="@string/user_agreement"
         android:textAllCaps="false"
         android:textColor="@color/search_black"
         android:textSize="16sp"
-        app:icon="@drawable/search_icon"
+        app:icon="@drawable/arrow_forward_icon"
         app:iconGravity="end"
         app:iconTint="@color/YP_Text_Gray" />
 
