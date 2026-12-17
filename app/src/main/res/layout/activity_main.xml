@@ -21,6 +21,7 @@
 
 
     <Button
+        android:id="@+id/button_search"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_marginHorizontal="@dimen/_16dp"
@@ -39,6 +40,7 @@
 
 
     <Button
+        android:id="@+id/button_media_library"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_marginHorizontal="@dimen/_16dp"
@@ -55,6 +57,7 @@
         app:iconTint="@color/YP_Black" />
 
     <Button
+        android:id="@+id/button_settings"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_marginHorizontal="@dimen/_16dp"
