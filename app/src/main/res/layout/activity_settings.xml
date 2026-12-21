@@ -28,8 +28,8 @@
             android:src="@drawable/arrow_back_icon"
             app:tint="@color/YP_Black" />
 
-        <com.google.android.material.switchmaterial.SwitchMaterial
-            android:id="@+id/setting_switch"
+        <TextView
+            android:id="@+id/setting_text"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
@@ -41,23 +41,17 @@
     </LinearLayout>
 
 
-
-
-    <Button
-        style="@style/Widget.MaterialComponents.Button.TextButton"
+    <androidx.appcompat.widget.SwitchCompat
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:gravity="start|center_vertical"
-        android:paddingLeft="16dp"
-        android:paddingRight="18dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="18dp"
         android:paddingVertical="20dp"
         android:text="@string/dark_mode"
         android:textAllCaps="false"
         android:textColor="@color/search_black"
-        android:textSize="16sp"
-        app:icon="@drawable/share_icon"
-        app:iconGravity="end"
-        app:iconTint="@color/YP_Text_Gray" />
+        android:textSize="16sp" />
 
     <Button
         style="@style/Widget.MaterialComponents.Button.TextButton"
