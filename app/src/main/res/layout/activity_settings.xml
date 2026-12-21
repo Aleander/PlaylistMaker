@@ -11,8 +11,8 @@
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginHorizontal="12dp"
-        android:layout_marginTop="10dp"
+        android:layout_marginHorizontal="0dp"
+        android:layout_marginTop="14dp"
         android:layout_marginBottom="34dp"
         android:gravity="center_vertical"
         android:orientation="horizontal">
@@ -22,7 +22,9 @@
             android:foreground="?attr/selectableItemBackground"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:padding="12dp"
+            android:paddingVertical="0dp"
+            android:paddingLeft="20dp"
+            android:paddingRight="28dp"
             android:background="?attr/selectableItemBackgroundBorderless"
 
             android:src="@drawable/arrow_back_icon"
@@ -33,7 +35,7 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:layout_marginStart="4dp"
+
             android:text="@string/setting_title"
             android:textColor="@color/YP_Black"
             android:textSize="@dimen/text_22sp" />
@@ -47,10 +49,11 @@
         android:gravity="start|center_vertical"
         android:paddingStart="16dp"
         android:paddingEnd="18dp"
-        android:paddingVertical="20dp"
+        android:paddingVertical="28dp"
         android:text="@string/dark_mode"
         android:textAllCaps="false"
         android:textColor="@color/search_black"
+        android:fontFamily="@font/ys_display_medium"
         android:textSize="16sp" />
 
     <Button
@@ -64,10 +67,13 @@
         android:text="@string/share"
         android:textAllCaps="false"
         android:textColor="@color/search_black"
+        android:fontFamily="@font/ys_display_medium"
+        android:letterSpacing="0"
         android:textSize="16sp"
         app:icon="@drawable/share_icon"
         app:iconGravity="end"
         app:iconTint="@color/YP_Text_Gray" />
+
 
     <Button
         style="@style/Widget.MaterialComponents.Button.TextButton"
@@ -80,6 +86,8 @@
         android:text="@string/support"
         android:textAllCaps="false"
         android:textColor="@color/search_black"
+        android:fontFamily="@font/ys_display_medium"
+        android:letterSpacing="0"
         android:textSize="16sp"
         app:icon="@drawable/support_icon"
         app:iconGravity="end"
@@ -96,6 +104,8 @@
         android:text="@string/user_agreement"
         android:textAllCaps="false"
         android:textColor="@color/search_black"
+        android:fontFamily="@font/ys_display_medium"
+        android:letterSpacing="0"
         android:textSize="16sp"
         app:icon="@drawable/arrow_forward_icon"
         app:iconGravity="end"
