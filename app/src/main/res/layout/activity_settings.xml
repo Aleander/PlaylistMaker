@@ -38,7 +38,7 @@
 
             android:text="@string/setting_title"
             android:textColor="@color/YP_Black"
-            android:textSize="@dimen/text_22sp" />
+            android:textSize="22sp" />
 
     </LinearLayout>
 
