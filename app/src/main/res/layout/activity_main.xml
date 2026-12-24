@@ -22,58 +22,22 @@
 
     <Button
         android:id="@+id/button_search"
-        android:foreground="?attr/selectableItemBackground"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_marginHorizontal="16dp"
-        android:layout_marginBottom="4dp"
-        android:layout_weight="1"
-        android:backgroundTint="@color/YP_White"
+        style="@style/MainMenuButtonStyle"
         android:text="@string/button_search"
-        android:textColor="@color/YP_Black"
-        android:textSize="22sp"
-        app:cornerRadius="20dp"
-        app:icon="@drawable/search_icon"
-        app:iconGravity="textStart"
-        app:iconPadding="8dp"
-        app:iconTint="@color/YP_Black" />
-
+        app:icon="@drawable/search_icon" />
 
     <Button
         android:id="@+id/button_media_library"
-        android:foreground="?attr/selectableItemBackground"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_marginHorizontal="16dp"
-        android:layout_marginBottom="4dp"
-        android:layout_weight="1"
-        android:backgroundTint="@color/YP_White"
+        style="@style/MainMenuButtonStyle"
         android:text="@string/button_media_library"
-        android:textColor="@color/YP_Black"
-        android:textSize="22sp"
-        app:cornerRadius="20dp"
-        app:icon="@drawable/media_library_icon"
-        app:iconGravity="textStart"
-        app:iconPadding="8dp"
-        app:iconTint="@color/YP_Black" />
+        app:icon="@drawable/media_library_icon" />
 
     <Button
         android:id="@+id/button_settings"
-        android:foreground="?attr/selectableItemBackground"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_marginHorizontal="16dp"
+        style="@style/MainMenuButtonStyle"
         android:layout_marginBottom="22dp"
-        android:layout_weight="1"
-        android:backgroundTint="@color/YP_White"
         android:text="@string/button_settings"
-        android:textColor="@color/YP_Black"
-        android:textSize="22sp"
-        app:cornerRadius="20dp"
-        app:icon="@drawable/settings_icon"
-        app:iconGravity="textStart"
-        app:iconPadding="8dp"
-        app:iconTint="@color/YP_Black" />
+        app:icon="@drawable/settings_icon" />
 
 
 </LinearLayout>
