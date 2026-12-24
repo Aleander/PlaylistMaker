@@ -24,8 +24,8 @@
             android:background="?attr/selectableItemBackgroundBorderless"
             android:foreground="?attr/selectableItemBackground"
             android:paddingVertical="0dp"
-            android:paddingLeft="20dp"
-            android:paddingRight="28dp"
+            android:paddingStart="20dp"
+            android:paddingEnd="28dp"
             android:src="@drawable/arrow_back_icon"
             app:tint="@color/YP_Black" />
 
@@ -36,6 +36,8 @@
             android:layout_weight="1"
             android:text="@string/setting_title"
             android:textColor="@color/YP_Black"
+            android:fontFamily="@font/ys_display_medium"
+            android:textFontWeight="500"
             android:textSize="22sp" />
 
     </LinearLayout>
@@ -44,7 +46,6 @@
     <androidx.appcompat.widget.SwitchCompat
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:fontFamily="@font/ys_display_medium"
         android:gravity="start|center_vertical"
         android:paddingVertical="28dp"
         android:paddingStart="16dp"
@@ -52,6 +53,7 @@
         android:text="@string/dark_mode"
         android:textAllCaps="false"
         android:textColor="@color/search_black"
+        android:fontFamily="@font/ys_display_regular"
         android:textSize="16sp" />
 
     <Button
