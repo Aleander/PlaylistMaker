@@ -9,4 +9,8 @@
     <color name="settings_head">@color/yp_white</color>
     <color name="settings_button_text">@color/yp_white</color>
     <color name="settings_button_icon">@color/yp_white</color>
+
+    <!-- Свитч экрана настроек -->
+    <color name="settings_switch_thumb">@color/yp_blue</color>
+    <color name="settings_switch_track">@color/yp_blue_light</color>
 </resources>

@@ -2,6 +2,9 @@
 <resources>
     <!-- Базовая палитра -->
     <color name="yp_blue">#3772E7</color>
+    <color name="yp_blue_light">#9FBBF3</color>
+    <color name="yp_turquoise">#00D6C3</color>
+    <color name="yp_turquoise_light">#76EAE0</color>
     <color name="yp_white">#FFFFFF</color>
     <color name="yp_black">#1A1B22</color>
     <color name="pure_black">#000000</color>
@@ -19,4 +22,9 @@
     <color name="settings_head">@color/yp_black</color>
     <color name="settings_button_text">@color/pure_black</color>
     <color name="settings_button_icon">@color/yp_text_gray</color>
+
+    <!-- Свитч экрана настроек -->
+    <color name="settings_switch_thumb">@color/yp_turquoise</color>
+    <color name="settings_switch_track">@color/yp_turquoise_light</color>
+
 </resources>

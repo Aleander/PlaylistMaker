@@ -44,6 +44,8 @@
 
 
     <androidx.appcompat.widget.SwitchCompat
+        app:thumbTint="@color/settings_switch_thumb"
+        app:trackTint="@color/settings_switch_track"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:gravity="start|center_vertical"
