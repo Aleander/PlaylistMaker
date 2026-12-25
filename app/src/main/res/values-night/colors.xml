@@ -2,11 +2,11 @@
 <resources>
 
     <!-- Главное меню -->
-    <color name="main_background">#1A1B22</color>
+    <color name="main_background">@color/yp_black</color>
 
     <!-- Экран настроек -->
-    <color name="settings_background">#1A1B22</color>
-    <color name="settings_head">#ffffff</color>
-    <color name="settings_button_text">#ffffff</color>
-    <color name="settings_button_icon">#ffffff</color>
+    <color name="settings_background">@color/yp_black</color>
+    <color name="settings_head">@color/yp_white</color>
+    <color name="settings_button_text">@color/yp_white</color>
+    <color name="settings_button_icon">@color/yp_white</color>
 </resources>
