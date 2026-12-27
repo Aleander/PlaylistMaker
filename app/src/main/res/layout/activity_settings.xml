@@ -65,6 +65,7 @@
         app:icon="@drawable/share_icon" />
 
     <Button
+        android:id="@+id/button_support"
         style="@style/SettingsMenuButtonStyle"
         android:text="@string/support"
         app:icon="@drawable/support_icon" />

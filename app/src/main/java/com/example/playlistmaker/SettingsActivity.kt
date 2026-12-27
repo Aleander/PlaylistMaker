@@ -28,6 +28,20 @@ class SettingsActivity : AppCompatActivity() {
             startActivity(displayIntent)
         }
 
+        val buttonSupport = findViewById<Button>(R.id.button_support)
+        buttonSupport.setOnClickListener {
+            val email = getString(R.string.support_email)
+            val subject = getString(R.string.support_subject)
+            val text = getString(R.string.support_text)
+            val intent = Intent(Intent.ACTION_SENDTO)
+            intent.data = Uri.parse("mailto:")
+            intent.putExtra(Intent.EXTRA_EMAIL, arrayOf(email))
+            intent.putExtra(Intent.EXTRA_SUBJECT, subject)
+            intent.putExtra(Intent.EXTRA_TEXT, text)
+
+            startActivity(intent)
+        }
+
         val buttonShare = findViewById<Button>(R.id.button_share)
         buttonShare.setOnClickListener {
             val message = getString(R.string.share_message)
