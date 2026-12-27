@@ -69,6 +69,7 @@
         app:icon="@drawable/support_icon" />
 
     <Button
+        android:id="@+id/button_user_agreement"
         style="@style/SettingsMenuButtonStyle"
         android:text="@string/user_agreement"
         app:icon="@drawable/arrow_forward_icon" />
