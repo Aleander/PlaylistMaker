@@ -28,6 +28,15 @@ class SettingsActivity : AppCompatActivity() {
             startActivity(displayIntent)
         }
 
+        val buttonShare = findViewById<Button>(R.id.button_share)
+        buttonShare.setOnClickListener {
+            val message = getString(R.string.share_message)
+            val intent = Intent(Intent.ACTION_SEND)
+            intent.type = "text/plain"
+            intent.putExtra(Intent.EXTRA_TEXT, message)
+            startActivity(intent)
+        }
+
         val buttonUserAgreement = findViewById<Button>(R.id.button_user_agreement)
         buttonUserAgreement.setOnClickListener {
             val url = getString(R.string.user_agreement_url)

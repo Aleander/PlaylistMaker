@@ -7,7 +7,9 @@
     <string name="setting_title">Настройки</string>
     <string name="dark_mode">Темная тема</string>
     <string name="share">Поделиться приложением</string>
+    <string name="share_message">https://yandex.ru/legal/practicum_offer/ru/</string>
     <string name="support">Написать в поддержку</string>
     <string name="user_agreement">Пользовательское соглашение</string>
-    <string name="user_agreement_url" >https://yandex.ru/legal/practicum_offer/ru/</string>
+    <string name="user_agreement_url">https://yandex.ru/legal/practicum_offer/ru/</string>
+
 </resources>

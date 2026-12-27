@@ -59,6 +59,7 @@
         android:textSize="16sp" />
 
     <Button
+        android:id="@+id/button_share"
         style="@style/SettingsMenuButtonStyle"
         android:text="@string/share"
         app:icon="@drawable/share_icon" />
