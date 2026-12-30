@@ -40,21 +40,21 @@
     </LinearLayout>
 
     <LinearLayout
+        android:id="@+id/container"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="16dp"
         android:layout_marginTop="8dp"
-        android:background="@color/search_edit_text_background"
+        android:background="@drawable/bg_search_edit_text"
         android:orientation="horizontal">
-
 
         <ImageView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
+            android:paddingVertical="10dp"
             android:paddingStart="12dp"
             android:paddingEnd="8dp"
-            android:paddingVertical="10dp"
             android:src="@drawable/search_icon_16_16"
             app:tint="@color/search_edit_text_hint" />
 
@@ -76,13 +76,13 @@
 
         <ImageView
             android:id="@+id/clearIcon"
-            android:visibility="gone"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
             android:paddingHorizontal="12dp"
             android:paddingVertical="10dp"
             android:src="@drawable/clear_icon_16_16"
+            android:visibility="gone"
             app:tint="@color/search_edit_text_hint" />
 
     </LinearLayout>
