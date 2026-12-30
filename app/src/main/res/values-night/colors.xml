@@ -13,4 +13,8 @@
     <!-- Свитч экрана настроек -->
     <color name="settings_switch_thumb">@color/yp_blue</color>
     <color name="settings_switch_track">@color/yp_blue_light</color>
+
+    <!-- Экран поиска -->
+    <color name="search_background">@color/yp_black</color>
+    <color name="search_head">@color/yp_white</color>
 </resources>

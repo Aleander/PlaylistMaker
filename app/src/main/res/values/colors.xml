@@ -27,4 +27,11 @@
     <color name="settings_switch_thumb">@color/yp_turquoise</color>
     <color name="settings_switch_track">@color/yp_turquoise_light</color>
 
+    <!-- Экран поиска -->
+    <color name="search_background">@color/yp_white</color>
+    <color name="search_head">@color/yp_black</color>
+
+
+
+
 </resources>
