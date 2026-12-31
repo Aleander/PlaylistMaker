@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Главное меню -->
+    <color name="main_background">@color/yp_black</color>
+
+    <!-- Экран настроек -->
+    <color name="settings_background">@color/yp_black</color>
+    <color name="settings_head">@color/yp_white</color>
+    <color name="settings_button_text">@color/yp_white</color>
+    <color name="settings_button_icon">@color/yp_white</color>
+
+    <!-- Свитч экрана настроек -->
+    <color name="settings_switch_thumb">@color/yp_blue</color>
+    <color name="settings_switch_track">@color/yp_blue_light</color>
+
+    <!-- Экран поиска -->
+    <color name="search_background">@color/yp_black</color>
+    <color name="search_head">@color/yp_white</color>
+
+    <!-- TextEdit экрана поиска -->
+    <color name="search_edit_text_background">@color/yp_white</color>
+    <color name="search_edit_text_hint">@color/yp_black</color>
+</resources>
